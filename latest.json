@@ -1,17 +1,17 @@
 {
-  "version": "0.2.67",
-  "published_at": "2026-12-08T09:32:20.802914+00:00",
+  "version": "0.2.68",
+  "published_at": "2026-12-08T09:53:06.812028+00:00",
   "notes": "Built from GitHub Actions.",
   "platforms": {
     "arch-x86_64": {
       "url": "https://raw.githubusercontent.com/pl0xi/time-tracker-updates/main/time-tracker-arch-x86_64.tar.gz",
-      "sha256": "8d0ddb6abed57ebc04101ba4c5552930fdc7b0cc2d7808675d7a8beeadb3cd0e",
-      "size": 11226868
+      "sha256": "1348045b7e2b7159ea2f8db43b2e68b171558784bcf7cb29a805859b0711bfe1",
+      "size": 11227175
     },
     "windows-x86_64": {
       "url": "https://raw.githubusercontent.com/pl0xi/time-tracker-updates/main/time-tracker-windows-x86_64.zip",
-      "sha256": "3c73b7f5e0634b6c3950c4ca55bab552f0a0b27703c207cfef6ceccf25a64fb9",
-      "size": 9015530
+      "sha256": "1c256c36bc856b292055029be63a1ec081c8464fcb8374067207c50d0e61c8ac",
+      "size": 9017609
     }
   }
 }
